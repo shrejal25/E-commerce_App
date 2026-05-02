@@ -1,0 +1,35 @@
+import React from 'react'
+import './Sidebar.css'
+import {Link} from 'react-router-dom'
+import add_product_icon from '../../assets/product_Cart.svg'
+import list_product_icon from '../../assets/product_list_icon.svg'
+import user from '../../assets/user.png'
+
+const Sidebar = () => {
+  return (
+    <div className='sidebar'>
+        <Link to={'/addproduct'} style={{textDecoration:"none"}}>
+        <div className='sidebar_item'>
+            <img src={add_product_icon} alt="" />
+            <p>Add Product</p>
+        </div>
+        </Link>
+        <Link to={'/listproduct'} style={{textDecoration:"none"}}>
+        <div className='sidebar_item'>
+            <img src={list_product_icon} alt="" />
+            <p>Add Product List</p>
+        </div>
+        </Link>
+        <Link to={'/allusers'} style={{textDecoration:"none"}}>
+        <div className='sidebar_item'>
+            <img src={user} alt="" height='40px'/>
+            <p style={{paddingRight:'60px'}}>Users</p>
+            <div></div>
+        </div>
+        </Link>
+        
+    </div>
+  )
+}
+
+export default Sidebar
